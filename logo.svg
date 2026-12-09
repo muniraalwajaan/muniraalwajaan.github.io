@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 180 150">
+
+    <defs>
+        <linearGradient id="logoGradient"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#a855f7"/>
+        </linearGradient>
+    </defs>
+
+    <path
+        d="M24 115V35L65 82L106 35V115
+           M81 115L122 35L163 115"
+        fill="none"
+        stroke="url(#logoGradient)"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+
+</svg>
